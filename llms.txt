@@ -8,6 +8,7 @@ At Syh Strategies, we help lenders build that foundation. Our work is focused on
 
 ## Services
 
+- [Service Offerings](https://syhstrategies.com/service-offerings): All seven services on one page
 - [Portfolio Analysis](https://syhstrategies.com/services/smb-portfolio-analysis): Syh Strategies offers a Portfolio Analysis service designed to provide actionable insights that help lenders optimize performance, manage risk, and drive sustainable growth.
 - [Credit Policy, Model, and Scorecard Development](https://syhstrategies.com/services/credit-scorecard-development): For over 10 years, Syh Strategies has worked with lenders of all sizes to develop, fine-tune, and adjust their underwriting credit models and scorecards.
 - [Financial Analysis Workspace](https://syhstrategies.com/services/financial-analysis-workspace): Qedet’s Financial Analysis Workspace brings borrower financial analysis into a controlled, auditable environment for small business lenders, private credit investors, and deal analysis teams.
