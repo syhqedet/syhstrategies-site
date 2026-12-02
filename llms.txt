@@ -19,7 +19,7 @@ At Syh Strategies, we help lenders build that foundation. Our work is focused on
 
 ## Qedet
 
-- [Qedet](https://syhstrategies.com/syh-strategies-qedet): Automated underwriting platform from Syh Strategies
+- [Qedet](https://qedet.com/): Automated underwriting platform from Syh Strategies
 - [Qedet demo](https://syhstrategies.com/syh-strategies-qedet-demo): Book a Qedet demonstration
 
 ## Case studies
