@@ -33,6 +33,7 @@ At Syh Strategies, we help lenders build that foundation. Our work is focused on
 ## Insights
 
 - [All insights](https://syhstrategies.com/insights)
+- [Not All Deposits Are Revenue](https://syhstrategies.com/blog/transaction-classification-smb-lending): 2026-12-08. How transaction classification helps small business lenders understand a merchant's revenue, cash flow and capacity to service financing.
 - [What Does an Export Order Need Before the Lender Can Fund It?](https://syhstrategies.com/blog/nsba-2022-export-financing): 2026-12-03. Among respondents comparing export finance with financing traditional operations, 41% found export finance harder, 55% about the same and 4% easier. A lender assessing a particular order needs the dates cash leaves, the terms on which the customer buys and the amount available to bridge the gap.
 - [How Much Cash Reaches the Borrower After Consolidation?](https://syhstrategies.com/blog/q3-2024-debt-consolidation): 2026-12-03. Subtract confirmed creditor payoffs and withheld charges from gross proceeds. Compare the cash remaining at closing with the borrower’s operating need, then compare the new payment schedule with the obligations actually retired.
 - [What Online Loan Applications Revealed About Small-Business Credit Demand](https://syhstrategies.com/blog/2019-click-submit-2): 2026-12-02. Among employer applicants in the report’s comparison, 22% approached both online and traditional lenders. A credit manager should distinguish the number of applications from the number of businesses seeking financing.
