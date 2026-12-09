@@ -38,34 +38,34 @@ z
 " style="fill: #ffffff"/>
    </g>
    <g id="patch_3">
-    <path d="M 35.136 154.9008 
-L 315.03744 154.9008 
-L 315.03744 120.4272 
-L 35.136 120.4272 
+    <path d="M 35.136 167 
+L 315.03744 167 
+L 315.03744 108 
+L 35.136 108 
 z
 " clip-path="url(#p29c2f04766)" style="fill: #376e62; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 315.03744 154.9008 
-L 415.00224 154.9008 
-L 415.00224 120.4272 
-L 315.03744 120.4272 
+    <path d="M 315.03744 167 
+L 415.00224 167 
+L 415.00224 108 
+L 315.03744 108 
 z
 " clip-path="url(#p29c2f04766)" style="fill: #4786a8; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 415.00224 154.9008 
-L 554.95296 154.9008 
-L 554.95296 120.4272 
-L 415.00224 120.4272 
+    <path d="M 415.00224 167 
+L 554.95296 167 
+L 554.95296 108 
+L 415.00224 108 
 z
 " clip-path="url(#p29c2f04766)" style="fill: #d99b46; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
-    <path d="M 554.95296 154.9008 
-L 701.568 154.9008 
-L 701.568 120.4272 
-L 554.95296 120.4272 
+    <path d="M 554.95296 167 
+L 701.568 167 
+L 701.568 108 
+L 554.95296 108 
 z
 " clip-path="url(#p29c2f04766)" style="fill: #b45c4e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
